@@ -1,0 +1,6 @@
+{
+  "name": "WanderLust",
+  "description": "Smart Tourism & Travel Guide with personalized AI-powered travel concierge, hotel bookings, and curated vacation packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

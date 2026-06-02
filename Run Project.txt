@@ -1,0 +1,3 @@
+npm run dev    // run this command for link of website
+
+http://0.0.0.0:3000   // run this command by editing it  http://127.0.0.1:3000 
